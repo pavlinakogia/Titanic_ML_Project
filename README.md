@@ -9,11 +9,17 @@ passenger survival on the Titanic using classification algorithms.
 
 Titanic_ML_Project/
 ├── train.csv            # Raw dataset (Kaggle)
+
 ├── train_clean.csv      # Preprocessed dataset
+
 ├── eda.py               # Exploratory Data Analysis
+
 ├── preprocessing.py     # Data cleaning & feature engineering
+
 ├── model.py             # Model training & evaluation
+
 ├── visuals              # Plots
+
 └── README.md            # This file
 
 ---
